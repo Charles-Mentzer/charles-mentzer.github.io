@@ -3,58 +3,34 @@ cv:
   label: Astrophysicist
   email: Cmentzer@gapp.nthu.edu.tw
   location: Hsinchu, Taiwan
-  image: ""
   summary: Astrophysicist specializing in polycyclic aromatic hydrocarbons (PAHs), interstellar dust, and ices, with a focus on their roles in planet-forming disks, protostellar sources, and merging/quasar galaxies observed with JWST NIRSpec and MIRI/MRS.
 
-  social_networks:
-    - network: X
-      username: ""
-    - network: GitHub
-      username: ""
-    - network: LinkedIn
-      username: ""
-
   address:
-    street: ""
     city: Hsinchu
-    region: ""
-    postalCode: ""
-    countryCode: TW
+    region: Taiwan
 
   sections:
     Education:
       - institution: University of Missouri -- Columbia
         location: Columbia, MO, US
-        url: ""
         area: Astrophysics
         studyType: Ph.D. Physics
         start_date: 2019-08
         end_date: 2025-07
-        score: ""
-        courses: ""
-        highlights: []
 
       - institution: University of Missouri -- Columbia
         location: Columbia, MO, US
-        url: ""
         area: Physics
         studyType: Master of Science
         start_date: 2019-08
         end_date: 2022-05
-        score: "3.929"
-        courses: ""
-        highlights: []
 
       - institution: University of South Florida
         location: Tampa, FL, US
-        url: ""
         area: "Physics (Minors: Mathematics & Astronomy)"
         studyType: Bachelor of Science
         start_date: 2014-08
         end_date: 2018-05
-        score: ""
-        courses: ""
-        highlights: []
 
     Experience:
       - company: National Tsing Hua University
@@ -63,7 +39,6 @@ cv:
         start_date: 2025-08
         end_date: Present
         summary: Investigations of PAHs, ices, and dust and their roles in the physics of planet-forming disks.
-        highlights: []
 
       - company: Moberly Area Community College
         position: Adjunct Faculty
@@ -71,7 +46,6 @@ cv:
         start_date: 2022-08
         end_date: 2025-01
         summary: Taught PHY101 Introduction to Physical Science and PHY162 General Astronomy, including in-person physics lab instruction and curriculum development for both classes.
-        highlights: []
 
       - company: University of Missouri LAWS Observatory
         position: Outreach Coordinator
@@ -79,15 +53,14 @@ cv:
         start_date: 2021-08
         end_date: 2025-07
         summary: General maintenance of equipment and orchestration of community and outreach events through the LAWS Observatory.
-        highlights: []
 
       - company: Dust and PAH Group, Dr. Aigen Li
         position: Research Assistant
         location: Columbia, MO, US
         start_date: 2020-05
         end_date: 2025-07
+        url: http://web.missouri.edu/~lia/
         summary: Theoretical studies of the interstellar medium (focus on interstellar dust and PAHs), formation of planetary systems (focus on protoplanetary dust disks around young stars), vibrational excitation of PAHs, and investigation of merging galaxies involving AGN, starburst, and quasar host galaxies through JWST NIRSpec and MIRI/MRS.
-        highlights: []
 
       - company: University of Missouri Physics Department
         position: Teaching Assistant
@@ -95,15 +68,14 @@ cv:
         start_date: 2019-08
         end_date: 2025-05
         summary: Ran labs and problem-solving discussions for Physics 1 & 2 with and without calculus; developed and ran ASTRON 1020 - Introduction to Laboratory Astronomy, an introductory course surveying astronomical methods, instruments, observations, and measurement techniques.
-        highlights: []
 
       - company: Computational Condensed Matter Group, Dr. Inna Ponomareva
         position: Research Assistant
         location: Tampa, FL, US
         start_date: 2018-08
         end_date: 2019-05
-        summary: "Conducted Molecular Dynamics simulations of ferroelectric relaxor Ba(Ti1-x,Zrx)O3 using supercomputer facilities. [http://shell.cas.usf.edu/~iponomar/index.html]"
-        highlights: []
+        url: http://shell.cas.usf.edu/~iponomar/index.html
+        summary: Conducted Molecular Dynamics simulations of ferroelectric relaxor Ba(Ti1-x,Zrx)O3 using supercomputer facilities.
 
       - company: Laboratory Development, Dr. Alexander McCormick
         position: Curriculum Development
@@ -111,490 +83,139 @@ cv:
         start_date: 2017-12
         end_date: 2018-05
         summary: Utilized circuitry and radio astronomy to detect radiation from the Sun to create and implement an exercise for upper-level astronomy students.
-        highlights: []
 
       - company: Planetary Science Group, Dr. Maria Womack
         position: Research Assistant
         location: Tampa, FL, US
         start_date: 2017-06
         end_date: 2018-05
-        summary: "Researched the visual brightness behavior of Comet C/1995 O1 (Hale-Bopp), including analyzing calibrations and statistics, calculating dust and total CO production models, and submitting results to the NASA archive. [https://www.mariawomack.com/]"
-        highlights: []
+        url: https://www.mariawomack.com/
+        summary: Researched the visual brightness behavior of Comet C/1995 O1 (Hale-Bopp), including analyzing calibrations and statistics, calculating dust and total CO production models, and submitting results to the NASA archive.
 
     Publications:
       - title: "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks"
-        authors:
-          - Charles Mentzer
-          - Daniel Harsono
-          - Jennifer Bergner
-          - Jennifer Noble
-          - Emmanuel Dartois
-          - Zhi-Yun Li
-          - Korash Assani
-          - Lukas Welzel
-          - Mayank Narang
-          - Julia Santos
-          - Nicole Arulanantham
-          - Klaus Pontoppidan
-          - Maria Drozdovskaya
-          - Melissa McClure
-          - Karin Öberg
-          - Yao-Lun Yang
-          - Will Thompson
-          - Elizabeth Yunerman
-          - Aditya Arabhavi
-          - Alice Booth
-        publisher: In Prep
-        releaseDate: ""
-        url: ""
-        summary: ""
+        publisher: arXiv:2611.38452
+        releaseDate: 2026-11
+        url: https://arxiv.org/abs/2611.38452
+        summary: "**C. Mentzer**, D. Harsono, J. B. Bergner, E. Dartois, J. A. Noble, Z.-Y. Li, K. Assani, et al."
 
       - title: Widespread Detection of Aromatic and Aliphatic Emission in the Dual Quasar J0749+2255 at Cosmic Noon
-        authors:
-          - C. E. Mentzer
-          - Aigen Li
-          - X. J. Yang
-        publisher: The Astrophysical Journal Letters, Volume 1005, Issue 2, id.L38, 10 pp.
+        publisher: The Astrophysical Journal Letters, 1005, L38
         releaseDate: 2026-07
         url: https://arxiv.org/abs/2607.03913
-        summary: ""
-
-      - title: "Phase Evolution in Ba(Ti1-x,Zrx)O3 Ferroelectric Relaxor from Atomistic Simulations"
-        authors:
-          - C. Mentzer
-          - S. Lisenkov
-          - Z. G. Fthenakis
-          - I. Ponomareva
-        publisher: Phys. Rev. B 99, 064111
-        releaseDate: 2019-02-25
-        url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.99.064111
-        summary: ""
+        summary: "**C. E. Mentzer**, A. Li, X. J. Yang"
 
       - title: "JWST Edge-on Disk Ice (JEDIce): Vibrationally hot, rotationally cold H2 in the outer disk of Oph 163131 non-thermally excited by UV and cosmic rays"
-        authors:
-          - Korash Assani
-          - Zhi-Yun Li
-          - Jennifer B. Bergner
-          - David A. Neufeld
-          - Daniel Harsono
-          - Maria N. Drozdovskaya
-          - Marco Padovani
-          - Emmanuel Dartois
-          - Jennifer A. Noble
-          - Nicole Arulanantham
-          - Alice S. Booth
-          - Yao-Lun Yang
-          - Mayank Narang
-          - Will E. Thompson
-          - Elizabeth Yunerman
-          - Karin I. Öberg
-          - Julia C. Santos
-          - Charles Mentzer
-          - Jon P. Ramsey
-          - Lukas Welzel
-          - Klaus M. Pontoppidan
-          - Melissa McClure
-        publisher: ""
+        publisher: arXiv:2607.09407
         releaseDate: 2026-07
         url: https://arxiv.org/abs/2607.09407
-        summary: ""
+        summary: "K. Assani, Z.-Y. Li, J. B. Bergner, D. A. Neufeld, D. Harsono, et al. (incl. **C. Mentzer**)"
 
       - title: "JWST Edge-on Disk Ice (JEDIce): Program overview and ice survey results"
-        authors:
-          - Jennifer B. Bergner
-          - Nicole Arulanantham
-          - Emmanuel Dartois
-          - Maria N. Drozdovskaya
-          - Daniel Harsono
-          - Melissa McClure
-          - Jennifer A. Noble
-          - Karin I. Öberg
-          - Klaus M. Pontoppidan
-          - Yao-Lun Yang
-          - Korash Assani
-          - Zhi-Yun Li
-          - Julia C. Santos
-          - Will E. Thompson
-          - Lukas Welzel
-          - Elizabeth S. Yunerman
-          - Aditya M. Arabhavi
-          - Alice S. Booth
-          - Charles Mentzer
-          - Mayank Narang
-          - Thomas Henning
-          - Inga Kamp
-          - Giulia Perotti
-          - Alice Somigliana
-        publisher: The Astrophysical Journal, Volume 1002, Issue 1, id.17, 18 pp.
+        publisher: The Astrophysical Journal, 1002, 17
         releaseDate: 2026-03
         url: https://arxiv.org/abs/2603.18163
-        summary: ""
+        summary: "J. B. Bergner, N. Arulanantham, E. Dartois, M. N. Drozdovskaya, D. Harsono, et al. (incl. **C. Mentzer**)"
 
       - title: The Visual Lightcurve of Comet C/1995 O1 (Hale-Bopp) from 1995 to 1999
-        authors:
-          - M. Womack
-          - O. Curtis
-          - D. A. Rabson
-          - O. Harrington Pinto
-          - K. Wierzchos
-          - S. Cruz Gonzalez
-          - G. Sarid
-          - C. Mentzer
-          - N. Lastra
-          - N. Pichette
-          - N. Ruffini
-          - T. Cox
-          - I. Rivera
-          - A. Micciche
-          - C. Jackson
-          - A. Homich
-          - A. Tollison
-          - S. Reed
-          - J. Zilka
-          - B. Henning
-          - M. Spinar
-          - S. Rosslyn Escoto
-          - T. Erdahl
-          - Marcel P. Goldschen-Ohm
-          - W. T. Uhl
-        publisher: The Planetary Science Journal, Volume 2, Issue 1, id.17, 16 pp.
+        publisher: The Planetary Science Journal, 2, 17
         releaseDate: 2021-02
         url: https://ui.adsabs.harvard.edu/abs/2021PSJ.....2...17W/abstract
-        summary: ""
-
-    "Advanced Manuscripts Awaiting Submission":
-      - title: On the Aliphatic Contents of PAHs in VV 114 as Revealed by JWST/NIRSpec
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        publisher: ""
-        releaseDate: ""
-        url: ""
-        summary: ""
-
-      - title: Modelling the PAH Emission in VV 114
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        publisher: ""
-        releaseDate: ""
-        url: ""
-        summary: ""
-
-      - title: "Red Stars over PAHs: Excitation of PAH Emission in UV-Poor Environments"
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        publisher: ""
-        releaseDate: ""
-        url: ""
-        summary: ""
-
-      - title: Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 97048
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-          - Gidi Yoffe
-          - Roy Van Boekel
-          - Thomas Henning
-          - Koen Maaskant
-          - L.B.F.M. Waters
-        publisher: ""
-        releaseDate: ""
-        url: ""
-        summary: ""
-
-      - title: Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 169142
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        publisher: ""
-        releaseDate: ""
-        url: ""
-        summary: ""
-
-      - title: PAH Emission in the Circumstellar Envelopes around R Coronae Borealis Stars
-        authors:
-          - K.J. Li
-          - C. Mentzer
-          - A. Li
-        publisher: ""
-        releaseDate: ""
-        url: ""
-        summary: ""
-
-    Conferences:
-      - title: "JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks"
-        event: Exploring the aromatic universe in the JWST era
-        location: London, Canada
-        date: 2026-07
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Daniel Harsono
-          - Jennifer Bergner
-          - Jennifer Noble
-          - Emmanuel Dartois
-          - Zhi-Yun Li
-          - Korash Assani
-          - Lukas Welzel
-          - Mayank Narang
-          - Julia Santos
-          - Nicole Arulanantham
-          - Klaus Pontoppidan
-          - Maria Drozdovskaya
-          - Melissa McClure
-          - Karin Öberg
-          - Yao-Lun Yang
-          - Will Thompson
-          - Elizabeth Yunerman
-          - Aditya Arabhavi
-          - Alice Booth
-        url: ""
-
-      - title: "JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks"
-        event: The Astronomical Society of the Republic of China (Taiwan)
-        location: Taiwan
-        date: 2026-05
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Daniel Harsono
-          - Jennifer Bergner
-          - Jennifer Noble
-          - Emmanuel Dartois
-          - Zhi-Yun Li
-          - Korash Assani
-          - Lukas Welzel
-          - Mayank Narang
-          - Julia Santos
-          - Nicole Arulanantham
-          - Klaus Pontoppidan
-          - Maria Drozdovskaya
-          - Melissa McClure
-          - Karin Öberg
-          - Yao-Lun Yang
-          - Will Thompson
-          - Elizabeth Yunerman
-          - Aditya Arabhavi
-          - Alice Booth
-        url: ""
-
-      - title: "Tracing the Missing Sulfur and Deuterium: The Role of Modified PAHs in the Interstellar Medium"
-        event: Annual Meeting of the Physical Society of Taiwan
-        location: Taiwan
-        date: 2026-01
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-          - X. J. Yang
-        url: ""
-
-      - title: Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope
-        event: "Laboratory Astrophysics Division special session \"Contributions to JWST Studies of Star Formation and the Interstellar Medium\" at American Astronomical Society"
-        location: National Harbor, Maryland, US
-        date: 2025-01
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        url: ""
-
-      - title: Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope
-        event: The 14th meeting on Cosmic Dust
-        location: Nagoya, Japan
-        date: 2024-08
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        url: https://www.cps-jp.org/~dust/Program_XIV_files/dust14-d4_02.pdf
-
-      - title: Red Stars over PAHs
-        event: The 13th meeting on Cosmic Dust
-        location: Kitakyushu, Japan
-        date: 2023-08
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-        url: https://www.cps-jp.org/~dust/Program_XIII_files/dust13-d2-07.pdf
-
-      - title: Infrared Emission Spectra of R Coronae Borealis Stars
-        event: The 13th meeting on Cosmic Dust
-        location: Kitakyushu, Japan
-        date: 2023-08
-        type: Contributed Oral Presentation
-        authors:
-          - Aigen Li
-          - J.R. Lin
-          - K.J. Li
-          - C.E. Mentzer
-          - W.Y. Cui
-          - J.R. Shi
-        url: https://www.cps-jp.org/~dust/Program_XIII_files/dust13-d2-06.pdf
-
-      - title: Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 97048
-        event: American Astronomical Society
-        location: Pasadena, California, US
-        date: 2022-06
-        type: Contributed Oral Presentation
-        authors:
-          - Charles Mentzer
-          - Aigen Li
-          - Gidi Yoffe
-          - Roy Van Boekel
-          - Thomas Henning
-          - Koen Maaskant
-          - L.B.F.M. Waters
-        url: https://submissions.mirasmart.com/AAS240/Itinerary/PresentationDetail.aspx?evdid=11
+        summary: "M. Womack, O. Curtis, D. A. Rabson, O. Harrington Pinto, K. Wierzchos, et al. (incl. **C. Mentzer**)"
 
       - title: "Phase Evolution in Ba(Ti1-x,Zrx)O3 Ferroelectric Relaxor from Atomistic Simulations"
-        event: Fundamental Physics of Ferroelectrics and Related Materials 2019
-        location: Tampa, Florida, US
-        date: 2019
-        type: Contributed Oral Presentation
-        authors:
-          - C. Mentzer
-          - S. Lisenkov
-          - Z. G. Fthenakis
-          - I. Ponomareva
-        url: https://www.materialsbydesign.org/schedule2019
+        publisher: Physical Review B, 99, 064111
+        releaseDate: 2019-02
+        url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.99.064111
+        summary: "**C. Mentzer**, S. Lisenkov, Z. G. Fthenakis, I. Ponomareva"
 
-      - title: Hale-Bopp Visual Lightcurve
-        event: American Astronomical Society October Meeting
-        location: Provo, Utah, US
-        date: 2017
-        type: Interactive Display
-        authors:
-          - Maria Womack
-          - A. Curtis
-          - N. Lastra
-          - O. Harrington Pinto
-          - D. A. Rabson
-          - K. Wierzchos
-          - T. Cox
-          - I. Rivera
-          - C. Mentzer
-          - N. Ruffini
-          - C. Jackson
-          - A. Micciche
-        url: https://tinyurl.com/y9qfhl5a
+    Manuscripts in Preparation:
+      - bullet: "**On the Aliphatic Contents of PAHs in VV 114 as Revealed by JWST/NIRSpec**: C. Mentzer, A. Li"
+      - bullet: "**Modelling the PAH Emission in VV 114**: C. Mentzer, A. Li"
+      - bullet: "**Red Stars over PAHs: Excitation of PAH Emission in UV-Poor Environments**: C. Mentzer, A. Li"
+      - bullet: "**Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 97048**: C. Mentzer, A. Li, G. Yoffe, R. van Boekel, T. Henning, K. Maaskant, L. B. F. M. Waters"
+      - bullet: "**Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 169142**: C. Mentzer, A. Li"
+      - bullet: "**PAH Emission in the Circumstellar Envelopes around R Coronae Borealis Stars**: K. J. Li, C. Mentzer, A. Li"
 
-    Proposals:
-      - title: "PAH Emission in the High-Latitude Translucent Cloud towards HD 210121: A sightline with Exceedingly Anomalous Ultraviolet Interstellar Extinction"
-        program: JWST Cycle 5 Proposal 10949 (Unsuccessful)
-        role: Principal Investigator
+    Conference Presentations:
+      - bullet: "**JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks**, contributed oral. *Exploring the Aromatic Universe in the JWST Era*, London, Canada, Jul 2026"
+      - bullet: "**JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks**, contributed oral. *Annual Meeting of the Astronomical Society of the Republic of China (Taiwan)*, May 2026"
+      - bullet: "**Tracing the Missing Sulfur and Deuterium: The Role of Modified PAHs in the Interstellar Medium**, contributed oral. *Annual Meeting of the Physical Society of Taiwan*, Jan 2026"
+      - bullet: "**Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope**, contributed oral. *AAS Laboratory Astrophysics Division special session: Contributions to JWST Studies of Star Formation and the Interstellar Medium*, National Harbor, MD, US, Jan 2025"
+      - bullet: "**Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope**, contributed oral. *14th Meeting on Cosmic Dust*, Nagoya, Japan, Aug 2024 ([abstract](https://www.cps-jp.org/~dust/Program_XIV_files/dust14-d4_02.pdf))"
+      - bullet: "**Red Stars over PAHs**, contributed oral. *13th Meeting on Cosmic Dust*, Kitakyushu, Japan, Aug 2023 ([abstract](https://www.cps-jp.org/~dust/Program_XIII_files/dust13-d2-07.pdf))"
+      - bullet: "**Infrared Emission Spectra of R Coronae Borealis Stars**, contributed oral (A. Li et al., incl. C. E. Mentzer). *13th Meeting on Cosmic Dust*, Kitakyushu, Japan, Aug 2023 ([abstract](https://www.cps-jp.org/~dust/Program_XIII_files/dust13-d2-06.pdf))"
+      - bullet: "**Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 97048**, contributed oral. *240th AAS Meeting*, Pasadena, CA, US, Jun 2022 ([abstract](https://submissions.mirasmart.com/AAS240/Itinerary/PresentationDetail.aspx?evdid=11))"
+      - bullet: "**Phase Evolution in Ba(Ti1-x,Zrx)O3 Ferroelectric Relaxor from Atomistic Simulations**, contributed oral. *Fundamental Physics of Ferroelectrics and Related Materials*, Tampa, FL, US, 2019 ([program](https://www.materialsbydesign.org/schedule2019))"
+      - bullet: "**Hale-Bopp Visual Lightcurve**, interactive display (M. Womack et al., incl. C. Mentzer). *American Astronomical Society October Meeting*, Provo, UT, US, 2017 ([abstract](https://tinyurl.com/y9qfhl5a))"
 
-      - title: "Moons of Mystery: Decoding the Aromatic and Aliphatic Organic Compositions of Phoebe, Hyperion, and Iapetus"
-        program: JWST Cycle 5 Proposal 10960 (Unsuccessful)
-        role: Principal Investigator
-
-      - title: "Red Stars over PAHs: Hunting for PAH Emission in vdB 135, a Reflection Nebula Devoid of Ultraviolet Radiation"
-        program: JWST Cycle 5 Proposal 10308 (Unsuccessful)
-        role: Co-Principal Investigator
+    Observing Proposals:
+      - bullet: "**PI**: PAH Emission in the High-Latitude Translucent Cloud towards HD 210121: A sightline with Exceedingly Anomalous Ultraviolet Interstellar Extinction. JWST Cycle 5, Proposal 10949 (not selected)"
+      - bullet: "**PI**: Moons of Mystery: Decoding the Aromatic and Aliphatic Organic Compositions of Phoebe, Hyperion, and Iapetus. JWST Cycle 5, Proposal 10960 (not selected)"
+      - bullet: "**Co-PI**: Red Stars over PAHs: Hunting for PAH Emission in vdB 135, a Reflection Nebula Devoid of Ultraviolet Radiation. JWST Cycle 5, Proposal 10308 (not selected)"
 
     Skills:
       - name: Radiative Transfer
-        level: ""
         icon: fa-solid fa-hashtag
-        keywords: "RADMC3D"
+        keywords: RADMC-3D
 
       - name: JWST Data Reduction
-        level: ""
         icon: fa-solid fa-satellite
-        keywords: "Uncalibrated IFU NIRSpec & MIRI/MRS data reduction"
+        keywords: Uncalibrated IFU NIRSpec & MIRI/MRS data reduction
 
       - name: Bayesian Model Fitting
-        level: ""
         icon: fa-solid fa-chart-line
-        keywords: "PAHFIT (IDL and Python), BAGPIPES"
+        keywords: PAHFIT (IDL and Python), BAGPIPES
 
       - name: Programming & Software
-        level: ""
         icon: fa-solid fa-code
-        keywords: "Python, Fortran 90/95, Shell Scripting, Excel, MS Suite, Pyplot, Gnuplot, Unix-based & Windows Operating Systems"
+        keywords: Python, Fortran 90/95, Shell Scripting, Excel, MS Suite, Pyplot, Gnuplot, Unix-based & Windows Operating Systems
 
       - name: Computational & Mathematical Methods
-        level: ""
         icon: fa-solid fa-calculator
-        keywords: "Neural Networks, Partial/Ordinary Differential Equations, Linear Algebra, Numerical Methods, Mathematical Modeling of Physical Systems, Statistical Analysis"
+        keywords: Neural Networks, Partial/Ordinary Differential Equations, Linear Algebra, Numerical Methods, Mathematical Modeling of Physical Systems, Statistical Analysis
 
       - name: Hardware
-        level: ""
         icon: fa-solid fa-microchip
-        keywords: "Component level computer construction, repair, update, and troubleshooting"
-
-    "Professional Societies":
-      - name: Physics and Astronomy Graduate Student Association
-        summary: "2019-2025 (Vice-President: 2021-2023)"
-
-      - name: Sigma Pi Sigma National Physics Honor Society
-        summary: "2018-Present"
-
-      - name: Society for Physics Students
-        summary: "2014-2019"
+        keywords: Component level computer construction, repair, update, and troubleshooting
 
     Awards:
-      - title: M. Stewart Scholarship
-        authors: []
-        date: 2020
-        awarder: ""
-        url: ""
-        summary: ""
-
-      - title: Newell S. Gingrich Physics & Astronomy Endowment
-        authors: []
-        date: 2021
-        awarder: ""
-        url: ""
-        summary: ""
-
-      - title: Rose Marie Dishman Endowed Scholarship in Physics
-        authors: []
-        date: 2022
-        awarder: ""
-        url: ""
-        summary: ""
+      - title: NTHU Postdoctoral Research Fellowship
+        date: 2025, 2026
+        awarder: National Tsing Hua University
 
       - title: Eli Stuart Haynes & Nola Anderson Haynes Scholarship
-        authors: []
         date: 2023
-        awarder: ""
-        url: ""
-        summary: ""
-
-      - title: Harry E. Hammond Teaching Assistant Award
-        authors: []
-        date: "2022 / 2023"
-        awarder: ""
-        url: ""
-        summary: ""
 
       - title: Carl & Brynn Anderson Travel Award
-        authors: []
         date: 2023
-        awarder: ""
-        url: ""
-        summary: ""
 
-      - title: NTHU Postdoctoral Research Fellow
-        authors: []
-        date: "2025-2026"
-        awarder: NTHU
-        url: ""
-        summary: ""
+      - title: Harry E. Hammond Teaching Assistant Award
+        date: 2022 / 2023
+
+      - title: Rose Marie Dishman Endowed Scholarship in Physics
+        date: 2022
+
+      - title: Newell S. Gingrich Physics & Astronomy Endowment
+        date: 2021
+
+      - title: M. Stewart Scholarship
+        date: 2020
+
+    Professional Societies:
+      - bullet: "**Physics and Astronomy Graduate Student Association**, 2019–2025 (Vice-President, 2021–2023)"
+      - bullet: "**Sigma Pi Sigma National Physics Honor Society**, 2018–present"
+      - bullet: "**Society of Physics Students**, 2014–2019"
 
     References:
       - name: Dr. Daniel Harsono
         icon: fa-solid fa-envelope
-        reference: "Assistant Professor. dharsono@gapp.nthu.edu.tw"
+        reference: "Assistant Professor, National Tsing Hua University. dharsono@gapp.nthu.edu.tw"
 
       - name: Dr. Aigen Li
         icon: fa-solid fa-envelope
-        reference: "Curators' Distinguished Professor of Astrophysics. lia@missouri.edu [http://web.missouri.edu/~lia/]"
+        reference: "Curators' Distinguished Professor of Astrophysics, University of Missouri. lia@missouri.edu ([website](http://web.missouri.edu/~lia/))"
 
       - name: Dr. Ingrid Mann
         icon: fa-solid fa-envelope
-        reference: "Professor of Space Physics. ingrid.b.mann@uit.no"
+        reference: "Professor of Space Physics, UiT The Arctic University of Norway. ingrid.b.mann@uit.no"
