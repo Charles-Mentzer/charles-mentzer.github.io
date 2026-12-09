@@ -16,7 +16,7 @@ cv:
         area: Astrophysics
         studyType: Ph.D. Physics
         start_date: 2019-08
-        end_date: 2025-07
+        end_date: 2025-05
 
       - institution: University of Missouri -- Columbia
         location: Columbia, MO, US
@@ -38,7 +38,7 @@ cv:
         location: Hsinchu, Taiwan
         start_date: 2025-08
         end_date: Present
-        summary: Investigations of PAHs, ices, and dust and their roles in the physics of planet-forming disks.
+        summary: Investigating PAHs, ices, and dust in planet-forming disks through JWST observations and radiative-transfer modeling, with a focus on PAH excitation, disk structure, and the physical and chemical processes governing planet-forming environments.
 
       - company: Moberly Area Community College
         position: Adjunct Faculty
@@ -93,6 +93,10 @@ cv:
         summary: Researched the visual brightness behavior of Comet C/1995 O1 (Hale-Bopp), including analyzing calibrations and statistics, calculating dust and total CO production models, and submitting results to the NASA archive.
 
     Publications:
+      - title: Modelling the PAH Emission in VV 114
+        publisher: Submitted to The Astrophysical Journal (under review)
+        summary: "**C. Mentzer**, A. Li"
+
       - title: "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks"
         publisher: arXiv:2611.38452
         releaseDate: 2026-11
@@ -131,17 +135,17 @@ cv:
 
     Manuscripts in Preparation:
       - bullet: "**On the Aliphatic Contents of PAHs in VV 114 as Revealed by JWST/NIRSpec**: C. Mentzer, A. Li"
-      - bullet: "**Modelling the PAH Emission in VV 114**: C. Mentzer, A. Li"
       - bullet: "**Red Stars over PAHs: Excitation of PAH Emission in UV-Poor Environments**: C. Mentzer, A. Li"
       - bullet: "**Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 97048**: C. Mentzer, A. Li, G. Yoffe, R. van Boekel, T. Henning, K. Maaskant, L. B. F. M. Waters"
       - bullet: "**Spatially Resolved PAH Emission in the Protoplanetary Disk around HD 169142**: C. Mentzer, A. Li"
       - bullet: "**PAH Emission in the Circumstellar Envelopes around R Coronae Borealis Stars**: K. J. Li, C. Mentzer, A. Li"
 
     Conference Presentations:
-      - bullet: "**JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks**, contributed oral. *Exploring the Aromatic Universe in the JWST Era*, London, Canada, Jul 2026"
-      - bullet: "**JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks**, contributed oral. *Annual Meeting of the Astronomical Society of the Republic of China (Taiwan)*, May 2026"
-      - bullet: "**Tracing the Missing Sulfur and Deuterium: The Role of Modified PAHs in the Interstellar Medium**, contributed oral. *Annual Meeting of the Physical Society of Taiwan*, Jan 2026"
-      - bullet: "**Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope**, contributed oral. *AAS Laboratory Astrophysics Division special session: Contributions to JWST Studies of Star Formation and the Interstellar Medium*, National Harbor, MD, US, Jan 2025"
+      - bullet: "**JWST Edge-on Disk Ice (JEDIce): Modelling PAHs in Oph 163131 using the Single Photon Approximation**, planned oral. *American Astronomical Society Meeting*, Salt Lake City, UT, US, Jan 2027"
+      - bullet: "**JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks**, contributed oral. *Exploring the Aromatic Universe in the JWST Era*, London, Canada, Jul 2026 ([program](https://www.aromaticuniverse.space/program/))"
+      - bullet: "**JWST Edge-on Disk Ice (JEDIce): An analysis of PAH signatures within the disks**, contributed oral. *Annual Meeting of the Astronomical Society of the Republic of China (Taiwan)*, May 2026 ([program](https://indico.phys.nthu.edu.tw/event/172/sessions/154/#20260517))"
+      - bullet: "**Tracing the Missing Sulfur and Deuterium: The Role of Modified PAHs in the Interstellar Medium**, contributed oral. *Annual Meeting of the Physical Society of Taiwan*, Jan 2026 ([abstract](https://tps2026.conf.tw/site/order/1655/Oral.aspx?sid=1655&lang=en))"
+      - bullet: "**Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope**, invited oral. *AAS Laboratory Astrophysics Division special session: Contributions to JWST Studies of Star Formation and the Interstellar Medium*, National Harbor, MD, US, Jan 2025"
       - bullet: "**Aromatics in Merging Galaxies Involving Active Galactic Nuclei and Starburst Cores as Probed by the James Webb Space Telescope**, contributed oral. *14th Meeting on Cosmic Dust*, Nagoya, Japan, Aug 2024 ([abstract](https://www.cps-jp.org/~dust/Program_XIV_files/dust14-d4_02.pdf))"
       - bullet: "**Red Stars over PAHs**, contributed oral. *13th Meeting on Cosmic Dust*, Kitakyushu, Japan, Aug 2023 ([abstract](https://www.cps-jp.org/~dust/Program_XIII_files/dust13-d2-07.pdf))"
       - bullet: "**Infrared Emission Spectra of R Coronae Borealis Stars**, contributed oral (A. Li et al., incl. C. E. Mentzer). *13th Meeting on Cosmic Dust*, Kitakyushu, Japan, Aug 2023 ([abstract](https://www.cps-jp.org/~dust/Program_XIII_files/dust13-d2-06.pdf))"
@@ -150,9 +154,9 @@ cv:
       - bullet: "**Hale-Bopp Visual Lightcurve**, interactive display (M. Womack et al., incl. C. Mentzer). *American Astronomical Society October Meeting*, Provo, UT, US, 2017 ([abstract](https://tinyurl.com/y9qfhl5a))"
 
     Observing Proposals:
-      - bullet: "**PI**: PAH Emission in the High-Latitude Translucent Cloud towards HD 210121: A sightline with Exceedingly Anomalous Ultraviolet Interstellar Extinction. JWST Cycle 5, Proposal 10949 (not selected)"
-      - bullet: "**PI**: Moons of Mystery: Decoding the Aromatic and Aliphatic Organic Compositions of Phoebe, Hyperion, and Iapetus. JWST Cycle 5, Proposal 10960 (not selected)"
-      - bullet: "**Co-PI**: Red Stars over PAHs: Hunting for PAH Emission in vdB 135, a Reflection Nebula Devoid of Ultraviolet Radiation. JWST Cycle 5, Proposal 10308 (not selected)"
+      - bullet: "**PI**: PAH Emission in the High-Latitude Translucent Cloud towards HD 210121: A sightline with Exceedingly Anomalous Ultraviolet Interstellar Extinction. JWST Cycle 6, Proposal 14757 (under review)"
+      - bullet: "**Co-PI**: Red Stars over PAHs: Hunting for PAH Emission in vdB 135, a Reflection Nebula Devoid of Ultraviolet Radiation. JWST Cycle 6, Proposal 15059 (under review)"
+      - bullet: "**Co-PI**: PAH emission in the Sombrero galaxy (M104), a quenching galaxy in transition from star-forming to quiescent. JWST Cycle 6, Proposal 16357 (under review)"
 
     Skills:
       - name: Radiative Transfer
@@ -163,9 +167,9 @@ cv:
         icon: fa-solid fa-satellite
         keywords: Uncalibrated IFU NIRSpec & MIRI/MRS data reduction
 
-      - name: Bayesian Model Fitting
+      - name: Bayesian Inference & Model Fitting
         icon: fa-solid fa-chart-line
-        keywords: PAHFIT (IDL and Python), BAGPIPES
+        keywords: UltraNest, PAHFIT (IDL and Python), BAGPIPES
 
       - name: Programming & Software
         icon: fa-solid fa-code
@@ -181,7 +185,7 @@ cv:
 
     Awards:
       - title: NTHU Postdoctoral Research Fellowship
-        date: 2025, 2026
+        date: 2025–2027
         awarder: National Tsing Hua University
 
       - title: Eli Stuart Haynes & Nola Anderson Haynes Scholarship
@@ -202,6 +206,13 @@ cv:
       - title: M. Stewart Scholarship
         date: 2020
 
+    Academic Service:
+      - bullet: "**NTHU Institute of Astronomy**: organized and coordinated the seminar series, 2026–present"
+      - bullet: "**Physics and Astronomy Graduate Student Association, University of Missouri**: organized and coordinated the seminar series, 2021–2023"
+
+    Student Mentorship:
+      - bullet: "**Shreya Binoy** (undergraduate, Amrita University, Amritapuri, India), Summer 2026. Project: Understanding the properties of planet formation (NCTS-TCA Summer Student Program 2026). Provided weekly technical supervision; the student's 20-minute presentation received the best talk award."
+
     Professional Societies:
       - bullet: "**Physics and Astronomy Graduate Student Association**, 2019–2025 (Vice-President, 2021–2023)"
       - bullet: "**Sigma Pi Sigma National Physics Honor Society**, 2018–present"
@@ -216,6 +227,6 @@ cv:
         icon: fa-solid fa-envelope
         reference: "Curators' Distinguished Professor of Astrophysics, University of Missouri. lia@missouri.edu ([website](http://web.missouri.edu/~lia/))"
 
-      - name: Dr. Ingrid Mann
+      - name: Dr. Jennifer Bergner
         icon: fa-solid fa-envelope
-        reference: "Professor of Space Physics, UiT The Arctic University of Norway. ingrid.b.mann@uit.no"
+        reference: "Assistant Professor of Chemistry, UC Berkeley. jbergner@berkeley.edu"
