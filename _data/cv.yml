@@ -1,6 +1,6 @@
 cv:
   name: Charles E. Mentzer
-  label: Astrophysicist
+  label: NTHU Postdoctoral Research Fellow
   email: Cmentzer@gapp.nthu.edu.tw
   location: Hsinchu, Taiwan
   summary: Astrophysicist specializing in polycyclic aromatic hydrocarbons (PAHs), interstellar dust, and ices, with a focus on their roles in planet-forming disks, protostellar sources, and merging/quasar galaxies observed with JWST NIRSpec and MIRI/MRS.
@@ -59,7 +59,6 @@ cv:
         location: Columbia, MO, US
         start_date: 2020-05
         end_date: 2025-07
-        url: http://web.missouri.edu/~lia/
         summary: Theoretical studies of the interstellar medium (focus on interstellar dust and PAHs), formation of planetary systems (focus on protoplanetary dust disks around young stars), vibrational excitation of PAHs, and investigation of merging galaxies involving AGN, starburst, and quasar host galaxies through JWST NIRSpec and MIRI/MRS.
 
       - company: University of Missouri Physics Department
@@ -74,7 +73,6 @@ cv:
         location: Tampa, FL, US
         start_date: 2018-08
         end_date: 2019-05
-        url: http://shell.cas.usf.edu/~iponomar/index.html
         summary: Conducted Molecular Dynamics simulations of ferroelectric relaxor Ba(Ti1-x,Zrx)O3 using supercomputer facilities.
 
       - company: Laboratory Development, Dr. Alexander McCormick
@@ -89,7 +87,6 @@ cv:
         location: Tampa, FL, US
         start_date: 2017-06
         end_date: 2018-05
-        url: https://www.mariawomack.com/
         summary: Researched the visual brightness behavior of Comet C/1995 O1 (Hale-Bopp), including analyzing calibrations and statistics, calculating dust and total CO production models, and submitting results to the NASA archive.
 
     Publications:
@@ -225,7 +222,7 @@ cv:
 
       - name: Dr. Aigen Li
         icon: fa-solid fa-envelope
-        reference: "Curators' Distinguished Professor of Astrophysics, University of Missouri. lia@missouri.edu ([website](http://web.missouri.edu/~lia/))"
+        reference: "Curators' Distinguished Professor of Astrophysics, University of Missouri. lia@missouri.edu"
 
       - name: Dr. Jennifer Bergner
         icon: fa-solid fa-envelope
